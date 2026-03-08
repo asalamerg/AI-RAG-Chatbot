@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+chat/
+.venv/
+
+# Local databases
+data/*.db
+data/memory.db
+
+# Vector Search Indexes
+data/faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db

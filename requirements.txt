@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+python-multipart
+python-dotenv
+pypdf
+PyPDF2
+tiktoken
+sentence-transformers

@@ -1,0 +1,20 @@
+version: '3.8'
+
+# Step 10: Docker Compose for Multi-Container Deployment
+# This is how the system becomes a globally scalable platform.
+# We run multiple instances of the API and route traffic to them.
+# In a real global setup, you'd substitute `docker-compose` for Kubernetes definitions.
+
+services:
+  web:
+    build: .
+    volumes:
+      - ./.env:/code/.env
+      # We mount a local volume for persistence of the vector index and session memory db
+      - ./data:/code/data
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    restart: unless-stopped
+    # In production, this can scale horizontally using Kubernetes Replicas and LoadBalancers
